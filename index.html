@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fragancias Areco</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">FRAGANCIAS ARECO</div>
+    <div class="cart" onclick="verCarrito()">🛒 (<span id="cart-count">0</span>)</div>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Tu esencia, tu historia</h1>
+        <button onclick="scrollToProducts()">Comprar ahora</button>
+    </div>
+</section>
+
+<section class="products" id="productos">
+    <h2>Catálogo</h2>
+
+    <div class="product-grid">
+        <div class="card">
+            <h3>Oud Noir</h3>
+            <p>$89.900</p>
+            <button onclick="agregar('Oud Noir', 89900)">Agregar</button>
+        </div>
+
+        <div class="card">
+            <h3>Amber Royale</h3>
+            <p>$84.900</p>
+            <button onclick="agregar('Amber Royale', 84900)">Agregar</button>
+        </div>
+
+        <div class="card">
+            <h3>Laila</h3>
+            <p>$79.900</p>
+            <button onclick="agregar('Laila', 79900)">Agregar</button>
+        </div>
+
+        <div class="card">
+            <h3>Sultan</h3>
+            <p>$89.900</p>
+            <button onclick="agregar('Sultan', 89900)">Agregar</button>
+        </div>
+    </div>
+</section>
+
+<div id="carrito" class="carrito">
+    <h2>Tu pedido</h2>
+    <ul id="lista"></ul>
+    <button onclick="enviarWhatsApp()">Finalizar por WhatsApp</button>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
